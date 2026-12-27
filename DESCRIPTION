@@ -1,0 +1,13 @@
+Package: pkgsolveOLGv5
+Type: Package
+Title: Solves a simple AK-OLG-model for closed economy in R/C++ (Stage 5 slim fixed-size RcppEigen)
+Version: 0.1.1
+Date: 2026-09-24
+Authors@R: 
+    person("Philip", "Schuster", email="schuster.philip@gmail.com", role=c("aut","cre"))
+Description: Solves a simple AK-OLG-model for closed economy in R/C++ using RcppEigen
+License: MIT + file LICENSE
+Imports: 
+    Rcpp (>= 1.0.9),
+    rootSolve
+LinkingTo: Rcpp, RcppEigen
